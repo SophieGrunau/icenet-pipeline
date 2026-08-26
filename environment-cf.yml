@@ -1,0 +1,14 @@
+channels:
+  - conda-forge
+dependencies:
+  - cartopy
+  - cudatoolkit=11.2
+  - cudnn=8.1.0
+  - eccodes
+  - ffmpeg
+  - hdf5
+  - ipykernel
+  - netcdf4<1.6.1
+  - openh264
+  - python=3.8
+  - xarray
