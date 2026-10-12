@@ -24,7 +24,7 @@ ensemble:
     - icenet_predict.sh.j2
     email:        someone@example.com
     job_file:     icenet_predict.sh
-    cluster:      short
+    cluster:      rocky
     nodes:        1
     ntasks:       8
     length:       00:30:00
